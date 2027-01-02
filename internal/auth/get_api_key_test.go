@@ -17,7 +17,7 @@ func TestGetAPIKey(t *testing.T) {
 		{
 			name:    "valid ApiKey header",
 			header:  "ApiKey my-secret-key",
-			wantKey: "my-secret-keyyy",
+			wantKey: "my-secret-key",
 		},
 		{
 			name:    "missing Authorization header",
